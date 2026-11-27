@@ -19,7 +19,7 @@ A high-performance **FastAPI-based image processing API** that extracts text (OC
 
 ## 📦 Repository
 
-👉 https://github.com/vikrant-project/image-ocr-api
+👉 https://github.com/dreamagent-xyz/image-ocr-api
 
 ---
 
@@ -204,4 +204,4 @@ If you like this project:
 ## 👨‍💻 Author
 
 **Vikrant Project**
-https://github.com/vikrant-project
+https://github.com/dreamagent-xyz
